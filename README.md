@@ -259,7 +259,6 @@ AI/ML Enthusiast | Python Developer | Software Developer
 
 GitHub: https://github.com/shra2115
 
-LinkedIn: Add Your LinkedIn URL
 
 ---
 
